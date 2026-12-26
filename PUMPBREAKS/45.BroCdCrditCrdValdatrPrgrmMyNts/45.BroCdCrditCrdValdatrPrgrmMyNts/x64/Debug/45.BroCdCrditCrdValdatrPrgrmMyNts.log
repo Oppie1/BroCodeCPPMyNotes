@@ -1,4 +1,0 @@
-﻿  main.cpp
-C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeMyNotes\45.BroCdCrditCrdValdatrPrgrmMyNts\45.BroCdCrditCrdValdatrPrgrmMyNts\main.cpp(86,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
-C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeMyNotes\45.BroCdCrditCrdValdatrPrgrmMyNts\45.BroCdCrditCrdValdatrPrgrmMyNts\main.cpp(117,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
-  45.BroCdCrditCrdValdatrPrgrmMyNts.vcxproj -> C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeMyNotes\45.BroCdCrditCrdValdatrPrgrmMyNts\x64\Debug\45.BroCdCrditCrdValdatrPrgrmMyNts.exe
